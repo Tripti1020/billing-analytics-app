@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+billing.db
+*.txt
+!requirements.txt
+.venv/
+venv/
