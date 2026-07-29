@@ -1,5 +1,8 @@
 # 🧾 Smart Billing & Sales Analytics System
 
+🔗 **Live Demo**: [tripti-billing-analytics-app.streamlit.app](https://tripti-billing-analytics-app.streamlit.app/)
+📦 **Repo**: [github.com/Tripti1020/billing-analytics-app](https://github.com/Tripti1020/billing-analytics-app)
+
 A retail billing application with a built-in sales analytics dashboard.
 Originally a desktop Tkinter script, rebuilt as a web app with **Streamlit**,
 a **SQLite** database, and **Pandas/Plotly**-powered analytics.
